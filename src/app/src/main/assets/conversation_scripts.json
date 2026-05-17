@@ -1,0 +1,631 @@
+{
+  "topics": [
+    {
+      "name": "Weekend Plans",
+      "levels": [
+        {
+          "level": "Intermediate",
+          "scripts": [
+            {
+              "id": 1,
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "Hi there! What are your plans for the weekend?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I'm thinking of going to the cinema.",
+                    "I will stay at home.",
+                    "I don't have any plans."
+                  ],
+                  "correct_answer": "I'm thinking of going to the cinema."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "That sounds fun! What movie are you planning to see?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I want to see the new horror movie.",
+                    "I want to see the new action movie that just came out.",
+                    "I have no idea."
+                  ],
+                  "correct_answer": "I want to see the new action movie that just came out."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Great choice! Do you want to grab a bite to eat before the movie?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "No, thank you.",
+                    "Yes, that sounds like a good idea.",
+                    "Maybe next time."
+                  ],
+                  "correct_answer": "Yes, that sounds like a good idea."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Perfect! I'll see you on Saturday then."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Work & Career",
+      "levels": [
+        {
+          "level": "Intermediate",
+          "scripts": [
+            {
+              "id": "WORK_01",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "Hey! I haven't seen you in a while. How is the new job?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "It is very boring and normal.",
+                    "It's just a typical 9-to-5 grind.",
+                    "I work from 9 am to 5 pm."
+                  ],
+                  "correct_answer": "It's just a typical 9-to-5 grind."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "That sounds exhausting. Do you like your boss at least?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "No, he micromanages everything I do.",
+                    "No, he watches me a lot.",
+                    "No, he is a small manager."
+                  ],
+                  "correct_answer": "No, he micromanages everything I do."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Yikes! Maybe you should look for something else."
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Yeah, I'm thinking of starting a side hustle.",
+                    "Yeah, I want a second job.",
+                    "Yeah, I will work more."
+                  ],
+                  "correct_answer": "Yeah, I'm thinking of starting a side hustle."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Advanced",
+          "scripts": [
+            {
+              "id": "WORK_02",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "Did you hear about Tom? He's not coming in today."
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Did he get the sack?",
+                    "Did he receive a bag?",
+                    "Is he fired from the job?"
+                  ],
+                  "correct_answer": "Did he get the sack?"
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Yeah, apparently he was slacking off too much."
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Well, he never really climbed the corporate ladder.",
+                    "He didn't like stairs.",
+                    "He wasn't ambitious enough."
+                  ],
+                  "correct_answer": "Well, he never really climbed the corporate ladder."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Food & Dining",
+      "levels": [
+        {
+          "level": "Beginner",
+          "scripts": [
+            {
+              "id": "FOOD_01",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "I am starving! Do you want to eat?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Yes, let's get some food.",
+                    "Yeah, let's grab some grub.",
+                    "Yes, I want nutrition."
+                  ],
+                  "correct_answer": "Yeah, let's grab some grub."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Sure. Should we go to that fancy Italian place?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "No, I'm broke. Let's go Dutch at a cheaper place.",
+                    "No, I have no money.",
+                    "No, let's share the money."
+                  ],
+                  "correct_answer": "No, I'm broke. Let's go Dutch at a cheaper place."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Fine by me. Pizza it is!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Travel Adventures",
+      "levels": [
+        {
+          "level": "Intermediate",
+          "scripts": [
+            {
+              "id": "TRAV_01",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "Your trip to New York starts tomorrow, right?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Yes, I have a night flight.",
+                    "Yeah, I'm taking the red-eye tonight.",
+                    "Yes, I fly with red eyes."
+                  ],
+                  "correct_answer": "Yeah, I'm taking the red-eye tonight."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Oof, that's tough. Make sure you pack everything."
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Don't worry, I'm a light traveler.",
+                    "I travel with light.",
+                    "I don't bring heavy things."
+                  ],
+                  "correct_answer": "Don't worry, I'm a light traveler."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Have fun and avoid the Times Square crowds!"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I know, that place is a tourist trap.",
+                    "That place traps tourists.",
+                    "That place is dangerous."
+                  ],
+                  "correct_answer": "I know, that place is a tourist trap."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "levels": [
+        {
+          "level": "Intermediate",
+          "scripts": [
+            {
+              "id": "TECH_01",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "Why aren't you answering my calls?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "My phone is acting up.",
+                    "My phone is performing badly.",
+                    "My phone is sick."
+                  ],
+                  "correct_answer": "My phone is acting up."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Maybe you should buy a new one."
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I can't, the new ones cost an arm and a leg.",
+                    "I can't, they are too much money.",
+                    "I have no budget."
+                  ],
+                  "correct_answer": "I can't, the new ones cost an arm and a leg."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shopping & Money",
+      "levels": [
+        {
+          "level": "Intermediate",
+          "scripts": [
+            {
+              "id": "SHOP_01",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "Wow, look at that jacket! It looks amazing on you."
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I know, but look at the price tag. It's a rip-off!",
+                    "Yes, but the price is stealing.",
+                    "I know, but it is bad money."
+                  ],
+                  "correct_answer": "I know, but look at the price tag. It's a rip-off!"
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Yeah, $500 is way too much. Maybe wait for a sale?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I guess I'll just do some window shopping for now.",
+                    "I will shop the window only.",
+                    "I will look at the glass."
+                  ],
+                  "correct_answer": "I guess I'll just do some window shopping for now."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Good idea. Unless you want to spend all your savings."
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "No way, I don't want to break the bank.",
+                    "No, I don't want to smash the bank.",
+                    "No, the bank is safe."
+                  ],
+                  "correct_answer": "No way, I don't want to break the bank."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Health & Fitness",
+      "levels": [
+        {
+          "level": "Advanced",
+          "scripts": [
+            {
+              "id": "HEALTH_01",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "You don't look so good. Are you okay?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I'm feeling a bit under the weather.",
+                    "I am feeling below the sky.",
+                    "I am feeling the climate."
+                  ],
+                  "correct_answer": "I'm feeling a bit under the weather."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Oh no. Do you have a fever?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "No, just a splitting headache.",
+                    "No, my head is breaking.",
+                    "No, a cracking head."
+                  ],
+                  "correct_answer": "No, just a splitting headache."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "You should go home and rest."
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I can't. I have to soldier on, I have a deadline.",
+                    "I have to be a soldier.",
+                    "I must fight the war."
+                  ],
+                  "correct_answer": "I can't. I have to soldier on, I have a deadline."
+                }
+              ]
+            },
+            {
+              "id": "HEALTH_02",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "Have you been to the gym lately?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Yeah, I'm trying to get back in shape.",
+                    "Yes, I want to be a circle.",
+                    "Yeah, I am shaping myself."
+                  ],
+                  "correct_answer": "Yeah, I'm trying to get back in shape."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "It's hard work, isn't it?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Totally. No pain, no gain!",
+                    "Yes, no hurt no money.",
+                    "Correct, pain is good."
+                  ],
+                  "correct_answer": "Totally. No pain, no gain!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "School & Education",
+      "levels": [
+        {
+          "level": "Intermediate",
+          "scripts": [
+            {
+              "id": "EDU_01",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "Are you coming to the party tonight?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I can't. I have to hit the books.",
+                    "I can't. I have to beat the books.",
+                    "No, I must punch the library."
+                  ],
+                  "correct_answer": "I can't. I have to hit the books."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Boring! You study too much."
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I have a big exam. I don't want to flunk.",
+                    "I have a test. I don't want to fall.",
+                    "I don't want to drop the class."
+                  ],
+                  "correct_answer": "I have a big exam. I don't want to flunk."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Fine. Good luck!"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Thanks, I'll ace it!",
+                    "Thanks, I will eat it!",
+                    "Thanks, I will win it!"
+                  ],
+                  "correct_answer": "Thanks, I'll ace it!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Movies & Entertainment",
+      "levels": [
+        {
+          "level": "Beginner",
+          "scripts": [
+            {
+              "id": "ENT_01",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "Did you see the new Marvel movie?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Yes, but it didn't live up to the hype.",
+                    "Yes, but the advertisement was wrong.",
+                    "Yes, but it wasn't tall enough."
+                  ],
+                  "correct_answer": "Yes, but it didn't live up to the hype."
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Really? I heard the ending was shocking."
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Don't tell me! No spoilers!",
+                    "Don't say it! No ruiners!",
+                    "Stop! No secrets!"
+                  ],
+                  "correct_answer": "Don't tell me! No spoilers!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Social & Relationships",
+      "levels": [
+        {
+          "level": "Advanced",
+          "scripts": [
+            {
+              "id": "SOC_01",
+              "dialog": [
+                {
+                  "speaker": "bot",
+                  "line": "Hey, do you want to grab coffee this afternoon?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "Can I take a rain check?",
+                    "Can I check the rain?",
+                    "Can we check the weather?"
+                  ],
+                  "correct_answer": "Can I take a rain check?"
+                },
+                {
+                  "speaker": "bot",
+                  "line": "Busy again? When are you free?"
+                },
+                {
+                  "speaker": "user",
+                  "options": [
+                    "I'm not sure. Let's play it by ear.",
+                    "I don't know. Let's use our ears.",
+                    "Let's listen to the music."
+                  ],
+                  "correct_answer": "I'm not sure. Let's play it by ear."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Casual Reductions",
+      "levels": [
+        {
+          "level": "Advanced",
+          "scripts": [
+            {
+              "id": "RED_SCRIPT_01",
+              "title": "Making Plans (Wanna / Gonna)",
+              "dialog": [
+                { "speaker": "bot", "line": "Hey! Whatcha doing this weekend?" },
+                { 
+                  "speaker": "user",
+                  "options": ["I don't know. I am going to stay home.", "I dunno. I'm gonna stay home.", "I do not know. I will stay home."],
+                  "correct_answer": "I dunno. I'm gonna stay home."
+                },
+                { "speaker": "bot", "line": "Boring! Wanna go to the movies?" },
+                { 
+                  "speaker": "user",
+                  "options": ["I want to, but I have to study.", "I wanna, but I gotta study.", "I desire to, but I must study."],
+                  "correct_answer": "I wanna, but I gotta study."
+                }
+              ]
+            },
+            {
+              "id": "RED_SCRIPT_02",
+              "title": "Quick Requests (Lemme / Gimme)",
+              "dialog": [
+                { "speaker": "bot", "line": "Do you have the remote control?" },
+                { 
+                  "speaker": "user",
+                  "options": ["Yeah, gimme a second.", "Yes, give me one second.", "Yes, hand it to me."],
+                  "correct_answer": "Yeah, gimme a second."
+                },
+                { "speaker": "bot", "line": "Okay, lemme know when you find it." },
+                { 
+                  "speaker": "user",
+                  "options": ["I gotcha!", "I understand you.", "I have received it."],
+                  "correct_answer": "I gotcha!"
+                }
+              ]
+            },
+            {
+              "id": "RED_SCRIPT_03",
+              "title": "Regret (Shoulda / Coulda)",
+              "dialog": [
+                { "speaker": "bot", "line": "The party last night was crazy! You missed it." },
+                { 
+                  "speaker": "user",
+                  "options": ["I know. I shoulda gone.", "I know. I should have gone.", "I know. I must go."],
+                  "correct_answer": "I know. I shoulda gone."
+                },
+                { "speaker": "bot", "line": "Yeah, you coulda met my sister." },
+                { 
+                  "speaker": "user",
+                  "options": ["Damn. I woulda liked that.", "Damn. I would have liked that.", "Damn. I will like that."],
+                  "correct_answer": "Damn. I woulda liked that."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

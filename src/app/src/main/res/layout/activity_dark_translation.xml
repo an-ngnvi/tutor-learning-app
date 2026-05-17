@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDF8F1"
+    android:padding="16dp"
+    tools:context=".DarkTranslationActivity">
+
+    <!-- Top Section: Speech Bubble Only (No Mascot) -->
+    <LinearLayout
+        android:id="@+id/top_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="32dp"
+        android:gravity="center_vertical">
+
+        <!-- Removed Mascot ImageView -->
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_corner_background"
+            android:backgroundTint="#3A5946" 
+            android:padding="16dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_sentence_to_translate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="This is my phone number."
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_sentence_hint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Đây là số điện thoại của tôi."
+                android:textColor="#DDDDDD"
+                android:textSize="14sp"
+                android:visibility="gone"
+                tools:visibility="visible"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Middle Section: Answer Area with Lines -->
+    <LinearLayout
+        android:id="@+id/answer_area_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:orientation="vertical">
+
+        <!-- Lines -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="40dp"/>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="40dp"/>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="40dp"/>
+
+        <!-- Flexbox for Drop Target (Overlaying lines) -->
+        <com.google.android.flexbox.FlexboxLayout
+            android:id="@+id/flexbox_answer_area"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-120dp"
+            android:minHeight="120dp"
+            app:flexWrap="wrap"
+            app:alignContent="flex_start"
+            android:paddingTop="10dp"/>
+
+    </LinearLayout>
+
+    <!-- Bottom Section: Word Bank and Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical">
+
+        <com.google.android.flexbox.FlexboxLayout
+            android:id="@+id/flexbox_word_bank"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:alignContent="flex_start"
+            app:flexWrap="wrap"
+            app:justifyContent="center" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btn_keyboard"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/rounded_corner_background"
+                android:backgroundTint="#DDDDDD"
+                android:src="@drawable/ic_keyboard"
+                app:tint="#3A5946"
+                android:padding="12dp"
+                android:scaleType="fitCenter"
+                android:layout_marginEnd="16dp"/>
+
+            <Button
+                android:id="@+id/btn_check_answer"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:text="KIỂM TRA"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="#3A5946"
+                android:textColor="@android:color/white"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    tools:context=".ChatActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        app:elevation="4dp">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@drawable/header_gradient"
+            app:title="Chat"
+            app:titleTextColor="@android:color/white"
+            app:subtitleTextColor="#E8F0E3" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/chat_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/appBarLayout"
+        android:layout_above="@+id/send_message_layout"
+        android:paddingTop="16dp"
+        android:paddingBottom="8dp"
+        android:clipToPadding="false" />
+
+    <LinearLayout
+        android:id="@+id/send_message_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:background="@drawable/bg_chat_input_area"
+        android:gravity="bottom">
+
+        <ImageButton
+            android:id="@+id/btn_select_image"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@drawable/ic_add_photo"
+            android:background="@drawable/bg_circle_button"
+            app:tint="@android:color/white"
+            android:layout_marginEnd="12dp"
+            android:elevation="2dp"
+            android:contentDescription="Add image"/>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <EditText
+                android:id="@+id/message_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Type a message..."
+                android:background="@drawable/bg_message_input"
+                android:paddingStart="20dp"
+                android:paddingEnd="48dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:minHeight="44dp"
+                android:maxHeight="120dp"
+                android:textColor="#333333"
+                android:textColorHint="#9CA3AF"
+                android:inputType="textCapSentences|textMultiLine" />
+            
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_smile"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="12dp"
+                app:tint="#9CA3AF"/>
+        </RelativeLayout>
+
+        <ImageButton
+            android:id="@+id/send_button"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@drawable/ic_send_filled"
+            android:background="@drawable/bg_circle_button"
+            app:tint="@android:color/white"
+            android:layout_marginStart="12dp"
+            android:elevation="2dp"
+            android:contentDescription="Send message"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

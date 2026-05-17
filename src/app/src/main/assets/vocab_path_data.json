@@ -1,0 +1,110 @@
+[
+  {
+    "topic_id": "family",
+    "topic_name": "Chủ đề Gia đình",
+    "levels": {
+      "beginner": ["father", "mother", "son", "daughter", "brother", "sister"],
+      "intermediate": ["parent", "children", "relative", "cousin", "uncle", "aunt"],
+      "advanced": ["ancestor", "descendant", "lineage", "progenitor", "matriarch", "patriarch"]
+    }
+  },
+  {
+    "topic_id": "animals",
+    "topic_name": "Chủ đề Động vật",
+    "levels": {
+      "beginner": ["dog", "cat", "fish", "bird", "lion", "tiger"],
+      "intermediate": ["elephant", "monkey", "reptile", "mammal", "amphibian", "insect"],
+      "advanced": ["invertebrate", "herbivore", "carnivore", "omnivore", "predator", "prey"]
+    }
+  },
+  {
+    "topic_id": "food",
+    "topic_name": "Chủ đề Đồ ăn & Uống",
+    "levels": {
+      "beginner": ["bread", "water", "rice", "egg", "milk", "cheese"],
+      "intermediate": ["vegetable", "fruit", "dessert", "beverage", "cuisine", "ingredient"],
+      "advanced": ["nutritious", "gourmet", "fermentation", "preservative", "culinary", "metabolism"]
+    }
+  },
+  {
+    "topic_id": "travel",
+    "topic_name": "Chủ đề Du lịch",
+    "levels": {
+      "beginner": ["travel", "ticket", "holiday", "beach", "hotel", "city"],
+      "intermediate": ["journey", "destination", "adventure", "explore", "luggage", "passport"],
+      "advanced": ["itinerary", "expedition", "globetrotter", "sojourn", "picturesque", "cosmopolitan"]
+    }
+  },
+  {
+    "topic_id": "technology",
+    "topic_name": "Chủ đề Công nghệ",
+    "levels": {
+      "beginner": ["computer", "mobile", "internet", "email", "photo", "video"],
+      "intermediate": ["software", "hardware", "keyboard", "network", "database", "algorithm"],
+      "advanced": ["cybersecurity", "encryption", "blockchain", "nanotechnology", "quantum", "automation"]
+    }
+  },
+  {
+    "topic_id": "science",
+    "topic_name": "Chủ đề Khoa học",
+    "levels": {
+      "beginner": ["earth", "moon", "sun", "star", "plant", "water"],
+      "intermediate": ["biology", "chemistry", "physics", "genetics", "energy", "fossil"],
+      "advanced": ["hypothesis", "experiment", "astronomy", "thermodynamics", "evolution", "ecosystem"]
+    }
+  },
+  {
+    "topic_id": "sports",
+    "topic_name": "Chủ đề Thể thao",
+    "levels": {
+      "beginner": ["ball", "game", "run", "jump", "win", "lose"],
+      "intermediate": ["team", "player", "match", "score", "stadium", "champion"],
+      "advanced": ["tournament", "athletics", "strategy", "endurance", "professional", "amateur"]
+    }
+  },
+  {
+    "topic_id": "music",
+    "topic_name": "Chủ đề Âm nhạc",
+    "levels": {
+      "beginner": ["song", "band", "sing", "dance", "guitar", "piano"],
+      "intermediate": ["melody", "rhythm", "harmony", "concert", "album", "genre"],
+      "advanced": ["symphony", "orchestra", "conductor", "composition", "improvisation", "virtuoso"]
+    }
+  },
+  {
+    "topic_id": "art",
+    "topic_name": "Chủ đề Nghệ thuật",
+    "levels": {
+      "beginner": ["draw", "paint", "color", "picture", "paper", "pen"],
+      "intermediate": ["sculpture", "gallery", "museum", "exhibition", "portrait", "landscape"],
+      "advanced": ["masterpiece", "abstract", "surrealism", "impressionism", "aesthetic", "curator"]
+    }
+  },
+  {
+    "topic_id": "history",
+    "topic_name": "Chủ đề Lịch sử",
+    "levels": {
+        "beginner": ["past", "king", "queen", "war", "country", "year"],
+        "intermediate": ["ancient", "empire", "revolution", "discovery", "civilization", "monarchy"],
+        "advanced": ["archaeology", "chronology", "dynasty", "renaissance", "reformation", "historiography"]
+    }
+  },
+  {
+    "topic_id": "geography",
+    "topic_name": "Chủ đề Địa lý",
+    "levels": {
+        "beginner": ["map", "world", "country", "city", "river", "ocean"],
+        "intermediate": ["continent", "mountain", "valley", "desert", "climate", "population"],
+        "advanced": ["hemisphere", "topography", "cartography", "demographics", "latitude", "longitude"]
+    }
+  },
+  {
+    "topic_id": "business",
+    "topic_name": "Chủ đề Kinh doanh",
+    "levels": {
+        "beginner": ["money", "work", "job", "buy", "sell", "company"],
+        "intermediate": ["customer", "product", "service", "market", "profit", "employee"],
+        "advanced": ["entrepreneur", "corporation", "globalization", "logistics", "subsidiary", "conglomerate"]
+    }
+  }
+]

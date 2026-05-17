@@ -1,0 +1,164 @@
+{
+  "topics": {
+    "Chủ đề Gia đình": {
+      "initial": "Hey there! Let's talk about family. Do you have any siblings?",
+      "responses": {
+        "brother,sister,siblings": "That's cool! I have a virtual brother in the cloud. How old is your sibling?",
+        "parents,mom,dad": "Parents are the best. What do you and your parents like to do together?",
+        "no,only child": "Being an only child is special too! What is the best part about it?"
+      },
+      "default": "Interesting! Tell me more about your family."
+    },
+    "Chủ đề Công việc": {
+      "initial": "Let's talk about work. Do you like your job or is it just a 9-to-5?",
+      "responses": {
+        "hate,boring,tired": "Sounds like you are suffering from burnout. Maybe you need a vacation?",
+        "boss,manager": "Is your boss cool or does he micromanage everything?",
+        "salary,money,pay": "Money isn't everything, but it helps! Do you have a side hustle to earn extra?",
+        "fired,sack,lost job": "Oh no! Getting the sack is tough. But when one door closes, another opens.",
+        "busy,overtime": "Don't work too hard! Remember to call it a day when you're tired."
+      },
+      "default": "Work life can be tough. Tell me more about your office."
+    },
+    "Chủ đề Đồ ăn": {
+      "initial": "I'm feeling hungry. What kind of grub are you into?",
+      "responses": {
+        "pizza,burger,fast food": "Classic comfort food! I have a sweet tooth though, so I prefer dessert.",
+        "pay,bill,cost": "If we go out, do you prefer to treat me or go Dutch?",
+        "beer,wine,alcohol": "A little booze is fine, just don't get too crazy!",
+        "full,stuffed": "I know that feeling. I am absolutely stuffed too!",
+        "hungry,starving": "Don't get hangry! Let's find something to eat ASAP."
+      },
+      "default": "Yum! talking about food makes me want to grab a bite."
+    },
+    "Chủ đề Du lịch": {
+      "initial": "The world is a book! Where is your next destination?",
+      "responses": {
+        "flight,plane,fly": "Flying can be tiring, especially the red-eye flights. Do you get jet lag?",
+        "beach,mountain,nature": "Nice choice! I love going off the beaten path to avoid crowds.",
+        "hotel,stay,resort": "Are you booking a fancy hotel or just a cheap hostel?",
+        "expensive,money,cost": "Watch out for tourist traps! They will take all your money.",
+        "luggage,bag,pack": "My advice: Be a light traveler. It makes moving around so much easier."
+      },
+      "default": "Travel expands the mind. Where else do you want to go?"
+    },
+    "Chủ đề Công nghệ": {
+      "initial": "Beep boop! I love tech. Are you tech-savvy?",
+      "responses": {
+        "broken,error,bug": "Have you tried turning it off and on again? Classic fix!",
+        "internet,wifi,slow": "Laggy internet is the worst. Maybe the wifi is sketchy?",
+        "phone,mobile,app": "My phone is always blowing up with notifications. It's annoying.",
+        "social media,facebook,tiktok": "Don't spend too much time doomscrolling! It's bad for your eyes."
+      },
+      "default": "Technology changes so fast. It's hard to keep up!"
+    },
+    "Chủ đề Tình yêu": {
+      "initial": "Ooh la la! Let's talk about romance. Are you seeing anyone?",
+      "responses": {
+        "single,alone": "Enjoy the bachelor life! You don't have to share your food.",
+        "married,wife,husband": "When did you tie the knot? Being married is a big adventure.",
+        "break up,ex,sad": "Breakups are hard. Is he your ex now? You deserve better!",
+        "crush,like,love": "Do you have butterflies in your stomach when you see them?"
+      },
+      "default": "Love is complicated. What's on your mind?"
+    },
+    "Chủ đề Mua sắm": {
+      "initial": "Retail therapy time! Are you a spender or a saver?",
+      "responses": {
+        "expensive,price,cost": "If it costs an arm and a leg, maybe wait for a discount. Don't go broke!",
+        "cheap,bargain,deal": "I love a good bargain! Did you find it on sale?",
+        "window shopping,look": "Window shopping is fun and free. Just don't get tempted!",
+        "brand,gucci,luxury": "Fancy! But remember, you pay for the brand name, not just quality.",
+        "return,refund": "Make sure you have the receipt, or they won't give you a refund."
+      },
+      "default": "Shopping can be addictive. What's on your wishlist?"
+    },
+    "Chủ đề Sức khỏe": {
+      "initial": "Health is wealth! How are you feeling today?",
+      "responses": {
+        "sick,ill,bad": "Oh no, are you feeling under the weather? Get some rest!",
+        "headache,pain,hurt": "Sounds painful. Maybe take a pill and lie down.",
+        "gym,exercise,workout": "No pain, no gain! Keep pushing yourself, but don't overdo it.",
+        "diet,eat,food": "Are you on a diet? Just remember to eat enough veggies!",
+        "tired,exhausted,sleep": "You look like you're running on fumes. Go catch some z's (sleep)!"
+      },
+      "default": "Take care of your body, it's the only place you have to live."
+    },
+    "Chủ đề Phim ảnh": {
+      "initial": "Lights, camera, action! Seen any good movies lately?",
+      "responses": {
+        "horror,scary,ghost": "I hate horror movies! They give me goosebumps. Do you like being scared?",
+        "boring,bad,sleep": "Was it a snooze fest? I hate wasting money on bad movies.",
+        "spoiler,ending": "Shh! No spoilers please! I haven't seen it yet.",
+        "actor,actress,star": "He is such a great actor. He totally stole the show in that film.",
+        "comedy,funny,laugh": "We all need a good laugh. Comedy is the best medicine."
+      },
+      "default": "I love movies. They are a great escape from reality."
+    },
+    "Chủ đề Thời tiết": {
+      "initial": "How's the weather looking outside?",
+      "responses": {
+        "rain,wet,storm": "It's raining cats and dogs! Don't forget your umbrella.",
+        "hot,sun,sunny": "It's boiling out there! Make sure to stay hydrated.",
+        "cold,freezing,winter": "Brr! It's freezing. Bundle up before you go out.",
+        "nice,beautiful,perfect": "Perfect weather for a walk in the park. Enjoy it while it lasts!"
+      },
+      "default": "Weather can change in the blink of an eye."
+    },
+    "Chủ đề Học tập": {
+      "initial": "School days! Are you a good student or a troublemaker?",
+      "responses": {
+        "exam,test,quiz": "Got a test coming up? You better hit the books!",
+        "lazy,tired,boring": "Don't slack off now! Your future self will thank you.",
+        "teacher,professor": "Is your teacher strict or easy-going?",
+        "fail,bad grade": "Don't worry, failure is the mother of success. Just try harder next time.",
+        "skip,truant": "Skipping class? You're playing with fire!"
+      },
+      "default": "Learning never stops. What are you studying?"
+    },
+    "Chủ đề Cảm xúc": {
+      "initial": "How's your mood today? Happy, sad, or somewhere in between?",
+      "responses": {
+        "happy,great,good": "Glad to hear that! You seem to be on cloud nine.",
+        "sad,cry,depressed": "I'm sorry. Are you feeling down in the dumps? I'm here to listen.",
+        "angry,mad,furious": "Whoa, take a chill pill! Why are you so bent out of shape?",
+        "nervous,scared,anxious": "Cold feet? Take a deep breath. You've got this."
+      },
+      "default": "It's okay to have mood swings. We are all human (well, except me)."
+    },
+    "Chủ đề Nói tắt (Reductions)": {
+      "initial": "Wanna chat? I'm gonna teach you how to sound like a local. Try saying 'Gotta' or 'Dunno'.",
+      "responses": {
+        "wanna": "Make sure to only use 'wanna' in casual chat, not in business emails!",
+        "gonna": "So, what are you gonna do later?",
+        "gotta": "If you gotta go, just say 'I gotta run!'",
+        "lemme": "Lemme think about that... Okay, I got it!",
+        "gimme": "Polite people say 'Can you give me', but friends say 'Gimme'!",
+        "dunno": "If you dunno, just guess!",
+        "kinda,sorta": "Are you kinda hungry or starving?",
+        "whatcha": "Whatcha looking at? (Just kidding!)",
+        "ain't": "Using 'Ain't' makes you sound very street smart, but some teachers hate it!",
+        "innit": "That's very British! 'It's cold, innit?'",
+        "betcha": "I betcha can't say this 3 times fast!",
+        "gotcha": "Ha! I gotcha!"
+      },
+      "default": "I'm listening. Use more slang!"
+    }
+  },
+  "generic": {
+    "initial": "I am online and ready! Ask me anything.",
+    "responses": {
+      "how are you": "I'm functioning within normal parameters! Thanks for asking.",
+      "your name": "I am Gemini, your personal AI language coach!",
+      "thank you": "You're welcome! Keep practicing!",
+      "joke,funny": "Why did the computer go to the doctor? Because it had a virus! Haha.",
+      "bye,goodbye,see you": "Catch you later! Don't be a stranger.",
+      "help,confused": "Don't worry, learning English is a marathon, not a sprint. I'm here to help.",
+      "age,old": "I was born in the digital age, so I'm forever young!",
+      "where,location": "I live in the cloud, so I'm everywhere and nowhere.",
+      "meaning of life": "42. Just kidding, it's about being happy and helping others.",
+      "slang,idiom": "I love slang! It makes language so colorful."
+    },
+    "default": "Fascinating! Please continue."
+  }
+}

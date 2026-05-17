@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="Tạo khóa học mới"
+        app:titleTextColor="@color/color_primary" />
+
+    <EditText
+        android:id="@+id/et_course_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tên khóa học (VD: Tiếng Anh Giao Tiếp)"
+        android:layout_marginTop="16dp"
+        android:padding="12dp"
+        android:background="@drawable/rounded_corner_background_light_gray"/>
+
+    <EditText
+        android:id="@+id/et_course_schedule"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Lịch học (VD: Thứ 2, 4, 6 - 19:00)"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"
+        android:background="@drawable/rounded_corner_background_light_gray"/>
+
+    <EditText
+        android:id="@+id/et_course_price"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Học phí (Số xu)"
+        android:inputType="number"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"
+        android:background="@drawable/rounded_corner_background_light_gray"/>
+
+    <EditText
+        android:id="@+id/et_course_description"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:hint="Mô tả khóa học..."
+        android:gravity="top"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"
+        android:background="@drawable/rounded_corner_background_light_gray"/>
+
+    <Button
+        android:id="@+id/btn_save_course"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Đăng khóa học"
+        android:backgroundTint="@color/color_primary"
+        android:textColor="@color/white"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>

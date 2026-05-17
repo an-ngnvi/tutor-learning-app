@@ -1,0 +1,64 @@
+{
+  "topics": [
+    {
+      "name": "Chủ đề Gia đình",
+      "exercises": [
+        {
+          "id": 1,
+          "sentence": "I love my family so much",
+          "word_bank": ["I", "love", "my", "family", "so", "much", "is", "are"]
+        },
+        {
+          "id": 2,
+          "sentence": "My father is a doctor",
+          "word_bank": ["My", "father", "is", "a", "doctor", "mother", "teacher"]
+        }
+      ]
+    },
+    {
+      "name": "Chủ đề Động vật",
+      "exercises": [
+        {
+          "id": 1,
+          "sentence": "The cat is sleeping",
+          "word_bank": ["The", "cat", "is", "sleeping", "dog", "eating"]
+        },
+        {
+          "id": 2,
+          "sentence": "Dogs are loyal animals",
+          "word_bank": ["Dogs", "are", "loyal", "animals", "cats", "wild"]
+        }
+      ]
+    },
+    {
+      "name": "Chủ đề Thiên nhiên",
+      "exercises": [
+        {
+          "id": 1,
+          "sentence": "The sun is shining brightly",
+          "word_bank": ["The", "sun", "is", "shining", "brightly", "moon", "dark"]
+        },
+        {
+          "id": 2,
+          "sentence": "Mountains are very high",
+          "word_bank": ["Mountains", "are", "very", "high", "rivers", "low"]
+        }
+      ]
+    },
+    {
+      "name": "Chủ đề Văn hóa",
+      "exercises": [
+        {
+          "id": 1,
+          "sentence": "Culture is important",
+          "word_bank": ["Culture", "is", "important", "food", "boring"]
+        },
+        {
+          "id": 2,
+          "sentence": "Traditions are passed down",
+          "word_bank": ["Traditions", "are", "passed", "down", "up", "new"]
+        }
+      ]
+    }
+  ]
+}

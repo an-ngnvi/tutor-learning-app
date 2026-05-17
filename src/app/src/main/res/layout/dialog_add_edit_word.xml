@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/et_word_en"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Từ tiếng Anh (VD: Hello)"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/et_word_vi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nghĩa tiếng Việt (VD: Xin chào)"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/et_pronunciation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Phiên âm (VD: /həˈloʊ/)" />
+
+</LinearLayout>

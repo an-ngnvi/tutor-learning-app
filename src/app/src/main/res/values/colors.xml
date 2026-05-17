@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- New Design System Palette -->
+    <color name="color_background">#FFFBF0</color> <!-- Kem Trứng -->
+    <color name="color_primary">#4E7C59</color>    <!-- Xanh Rêu Đậm -->
+    <color name="color_secondary">#6D4C41</color> <!-- Nâu Cà Phê -->
+    <color name="color_error">#BF360C</color>      <!-- Đỏ Gạch -->
+
+    <!-- Arena Screen Specific Colors -->
+    <color name="tab_active_color">#4E7C59</color>
+    <color name="tab_inactive_color">#E0E0E0</color>
+    <color name="bet_button_default_color">#EFEBE9</color>
+    <color name="bet_button_selected_color">#8D6E63</color>
+    <color name="bet_button_default_text_color">#5D4037</color>
+    <color name="button_primary_color">#4E7C59</color>
+    <color name="button_secondary_color">#E0E0E0</color>
+
+    <!-- Game Answer State Colors -->
+    <color name="green">#4CAF50</color> <!-- Green -->
+    <color name="correct_answer">#4CAF50</color> <!-- Green -->
+    <color name="incorrect_answer">#F44336</color> <!-- Red -->
+    <color name="reveal_answer">#2196F3</color> <!-- Blue -->
+
+    <!-- UI State Colors -->
+    <color name="dark_gray">#757575</color>
+
+    <!-- Old colors - can be removed or refactored later -->
+    <color name="light_green_background">#F0F4F0</color>
+    <color name="green_text">#388E3C</color>
+    <color name="light_yellow_card">#FFF9E6</color>
+    <color name="dark_brown_card">#D7CCC8</color>
+    <color name="bottom_nav_background">#FFFFFF</color>
+    <color name="bottom_nav_item_tint">#BDBDBD</color>
+    <color name="bottom_nav_item_tint_active">#388E3C</color>
+    <color name="green_dark_arena">#6B8E59</color>
+    <color name="arena_tab_background">#EFEBE9</color>
+    <color name="game_background_beige">#F5F5DC</color>
+    <color name="game_dark_green">#556B2F</color>
+    <color name="game_earthy_brown">#8B4513</color>
+    <color name="flashcard_white">#FFFFFF</color>
+
+    <!-- Rewards Screen Colors -->
+    <color name="yellow">#FFC107</color>
+    <color name="grey_border">#E0E0E0</color>
+
+    <!-- Pomodoro Colors -->
+    <color name="bg_cream">#FFFBF0</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="progress_track">#E0E0E0</color>
+    <color name="primary_green">#4E7C59</color>
+    <color name="primary_green_dark">#2E5C39</color>
+    <color name="accent_orange">#FF9800</color>
+
+    <!-- Invoice/Receipt Colors -->
+    <color name="receipt_bg">#FFFFFF</color>
+    <color name="stat_xp">#FFC107</color>
+    <color name="stat_activity">#2196F3</color>
+    <color name="stat_time">#4CAF50</color>
+    <color name="stat_brain">#9C27B0</color>
+    
+    <!-- New colors added for Scan Activity -->
+    <color name="primary_brown">#6D4C41</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="surface_card">#FFFFFF</color>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="@android:color/transparent">
+
+    <TextView
+        android:id="@+id/tv_congrats"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chúc mừng!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFC107"/>
+
+    <ImageView
+        android:id="@+id/iv_reward_item"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/ic_mystery_box"/>
+
+    <TextView
+        android:id="@+id/tv_reward_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Hộp quà bí ẩn"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tv_reward_rarity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Thường"
+        android:textStyle="bold"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="4dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/rarity_badge_background"/>
+
+    <Button
+        android:id="@+id/btn_collect"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Nhận"/>
+
+</LinearLayout>

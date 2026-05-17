@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDF8F1"
+    tools:context=".ArenaActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:title="Đấu trường" />
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="16dp">
+
+            <!-- Header Section -->
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="16dp"
+                app:srcCompat="@drawable/ic_swords" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Đấu trường Giao tiếp"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#5D4037"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Thi tài giao tiếp, nhận đánh giá từ AI"
+                android:textSize="16sp"
+                android:textColor="#5D4037"
+                android:layout_marginTop="4dp"/>
+
+            <!-- Stats Cards Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="24dp"
+                android:weightSum="3">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardElevation="2dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="12dp">
+                        <TextView
+                            android:id="@+id/tv_user_wins"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="98"
+                            android:textSize="22sp"
+                            android:textStyle="bold"
+                            android:textColor="#5D4037"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Số trận"
+                            android:textSize="14sp"
+                            android:textColor="#8D6E63"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardElevation="2dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="12dp">
+                        <TextView
+                            android:id="@+id/tv_user_points"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="1,890"
+                            android:textSize="22sp"
+                            android:textStyle="bold"
+                            android:textColor="#5D4037"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Điểm"
+                            android:textSize="14sp"
+                            android:textColor="#8D6E63"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardElevation="2dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="12dp">
+                        <TextView
+                            android:id="@+id/tv_user_rank"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="#4"
+                            android:textSize="22sp"
+                            android:textStyle="bold"
+                            android:textColor="#5D4037"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Hạng"
+                            android:textSize="14sp"
+                            android:textColor="#8D6E63"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            <!-- User Coin Balance -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp"
+                android:gravity="center_vertical"
+                android:background="@drawable/rounded_corners_background"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_ribbon" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="Xu của bạn:"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tv_user_coins"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    tools:text="1,250"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Tab Selector Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/rounded_corners_background"
+                android:padding="4dp"
+                android:layout_marginTop="24dp">
+
+                <Button
+                    android:id="@+id/btn_challenge"
+                    style="@style/Widget.AppCompat.Button.Borderless"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Thách đấu"
+                    android:textColor="@drawable/tab_text_color_selector"
+                    android:background="@drawable/tab_background_selector"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Small"
+                    android:paddingVertical="8dp"/>
+
+                <Button
+                    android:id="@+id/btn_history"
+                    style="@style/Widget.AppCompat.Button.Borderless"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Lịch sử"
+                    android:textColor="@drawable/tab_text_color_selector"
+                    android:background="@drawable/tab_background_selector"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Small"
+                    android:paddingVertical="8dp"/>
+
+                <Button
+                    android:id="@+id/btn_leaderboard"
+                    style="@style/Widget.AppCompat.Button.Borderless"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Bảng xếp hạng"
+                    android:textColor="@drawable/tab_text_color_selector"
+                    android:background="@drawable/tab_background_selector"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Small"
+                    android:paddingVertical="8dp"/>
+
+            </LinearLayout>
+
+            <!-- Content sections for each tab -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <LinearLayout
+                    android:id="@+id/challenge_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <!-- Subject Selection Section -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:cardCornerRadius="16dp"
+                        app:cardBackgroundColor="#FFFFFF"
+                        app:cardElevation="4dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Chọn chủ đề giao tiếp"
+                                android:textSize="18sp"
+                                android:textColor="#000000"
+                                android:textStyle="bold"/>
+
+                            <GridLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:columnCount="1"
+                                android:layout_marginTop="16dp"
+                                android:useDefaultMargins="true">
+
+                                <!-- English Card -->
+                                <androidx.cardview.widget.CardView
+                                    android:id="@+id/card_english"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    app:cardCornerRadius="12dp"
+                                    app:cardBackgroundColor="#F9F9F9"
+                                    app:cardElevation="1dp"
+                                    android:clickable="true"
+                                    android:focusable="true"
+                                    android:foreground="?android:attr/selectableItemBackground">
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical"
+                                        android:gravity="center"
+                                        android:padding="16dp">
+                                        <ImageView
+                                            android:layout_width="40dp"
+                                            android:layout_height="40dp"
+                                            app:srcCompat="@drawable/ic_english" /> 
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginTop="8dp"
+                                            android:text="Tiếng Anh"
+                                            android:textSize="16sp"
+                                            android:textColor="#5D4037"/>
+                                    </LinearLayout>
+                                </androidx.cardview.widget.CardView>
+
+                            </GridLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Betting Section -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardBackgroundColor="#FFFFFF"
+                        app:cardElevation="4dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Đặt cược (Xu)"
+                                android:textSize="18sp"
+                                android:textColor="#000000"
+                                android:textStyle="bold"/>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical"
+                                android:layout_marginTop="16dp">
+
+                                <FrameLayout
+                                    android:id="@+id/btn_minus_bet"
+                                    android:layout_width="48dp"
+                                    android:layout_height="48dp"
+                                    android:background="@drawable/rounded_corners_background_button">
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="-"
+                                        android:textSize="20sp"
+                                        android:textStyle="bold"
+                                        android:textColor="#5D4037"
+                                        android:layout_gravity="center"/>
+                                </FrameLayout>
+
+                                <TextView
+                                    android:id="@+id/tv_bet_amount"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    tools:text="50"
+                                    android:textSize="24sp"
+                                    android:textStyle="bold"
+                                    android:textColor="#5D4037"
+                                    android:gravity="center"/>
+
+                                <FrameLayout
+                                    android:id="@+id/btn_plus_bet"
+                                    android:layout_width="48dp"
+                                    android:layout_height="48dp"
+                                    android:background="@drawable/rounded_corners_background_button">
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="+"
+                                        android:textSize="20sp"
+                                        android:textStyle="bold"
+                                        android:textColor="#5D4037"
+                                        android:layout_gravity="center"/>
+                                </FrameLayout>
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:layout_marginTop="16dp"
+                                android:gravity="center">
+                                <Button
+                                    android:id="@+id/btn_bet_25"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:layout_marginEnd="8dp"
+                                    android:text="25"
+                                    android:backgroundTint="#EFEBE9"
+                                    android:textColor="#5D4037"
+                                    app:cornerRadius="10dp"/>
+                                <Button
+                                    android:id="@+id/btn_bet_50"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:layout_marginHorizontal="4dp"
+                                    android:text="50"
+                                    android:backgroundTint="#8D6E63"
+                                    android:textColor="#FFFFFF"
+                                    app:cornerRadius="10dp"/>
+                                <Button
+                                    android:id="@+id/btn_bet_100"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:layout_marginHorizontal="4dp"
+                                    android:text="100"
+                                    android:backgroundTint="#EFEBE9"
+                                    android:textColor="#5D4037"
+                                    app:cornerRadius="10dp"/>
+                                <Button
+                                    android:id="@+id/btn_bet_200"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:layout_marginStart="8dp"
+                                    android:text="200"
+                                    android:backgroundTint="#EFEBE9"
+                                    android:textColor="#5D4037"
+                                    app:cornerRadius="10dp"/>
+                            </LinearLayout>
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Action Buttons -->
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp">
+                        
+                        <TextView
+                            android:id="@+id/tv_plays_left"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerHorizontal="true"
+                            android:text="Số lượt chơi còn lại: 3/3"
+                            android:textColor="#5D4037"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp"/>
+
+                        <Button
+                            android:id="@+id/btn_find_random_opponent"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/tv_plays_left"
+                            android:text="Bắt đầu thi đấu với AI"
+                            android:backgroundTint="#6B8E59"
+                            android:textColor="#FFFFFF"
+                            android:paddingVertical="12dp"
+                            app:cornerRadius="16dp" />
+
+                        <ProgressBar
+                            android:id="@+id/find_opponent_progress"
+                            style="?android:attr/progressBarStyleSmall"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerInParent="true"
+                            android:visibility="gone"
+                            android:indeterminateTint="@android:color/white"/>
+                    </RelativeLayout>
+
+                    <Button
+                        android:id="@+id/btn_challenge_friends"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Thách đấu bạn bè"
+                        android:layout_marginTop="12dp"
+                        android:backgroundTint="#8D6E63"
+                        android:textColor="#FFFFFF"
+                        android:paddingVertical="12dp"
+                        app:cornerRadius="16dp"
+                        android:drawableStart="@null" />
+
+                    <!-- Game Rules Section -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardBackgroundColor="#FFFFFF"
+                        app:cardElevation="4dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="📜 Luật chơi"
+                                android:textSize="18sp"
+                                android:textColor="#000000"
+                                android:textStyle="bold"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="16dp"
+                                android:text="• Giao tiếp về một chủ đề trong 3 phút"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:text="• AI sẽ chấm điểm cuộc hội thoại"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:text="• Top 3 bảng xếp hạng ngày nhận thưởng"/>
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+                
+                <!-- History and Leaderboard layouts... -->
+                <LinearLayout
+                    android:id="@+id/history_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rv_history"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                        tools:listitem="@layout/item_history"
+                        tools:itemCount="5"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/leaderboard_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+                    
+                    <TextView
+                        android:id="@+id/tv_countdown_leaderboard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Kết thúc sau: --:--:--"
+                        android:textSize="14sp"
+                        android:gravity="center"
+                        android:layout_marginBottom="8dp"
+                        android:textColor="#D32F2F"/>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rv_leaderboard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                        tools:listitem="@layout/item_leaderboard"
+                        tools:itemCount="5"/>
+
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+</ScrollView>

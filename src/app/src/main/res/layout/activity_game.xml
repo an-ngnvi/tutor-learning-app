@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/game_background_beige"
+    tools:context=".GameActivity">
+
+    <!-- Player Info Header -->
+    <LinearLayout
+        android:id="@+id/player_info_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <!-- Player 1 (You) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="start">
+
+            <TextView
+                android:id="@+id/tv_player1_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bạn"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tv_player1_score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"/>
+            
+            <View
+                android:id="@+id/status_player1"
+                android:layout_width="24dp"
+                android:layout_height="8dp"
+                android:background="@android:color/darker_gray"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_timer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/game_dark_green"
+            android:textSize="24sp"
+            tools:text="15" />
+
+        <!-- Player 2 (Opponent) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="end">
+
+            <TextView
+                android:id="@+id/tv_player2_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Đối thủ"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tv_player2_score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"/>
+
+            <View
+                android:id="@+id/status_player2"
+                android:layout_width="24dp"
+                android:layout_height="8dp"
+                android:background="@android:color/darker_gray"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/question_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/player_info_header"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:max="10" 
+        android:progressTint="@color/game_dark_green"/>
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/flashcard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_margin="32dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@color/flashcard_white">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/tv_question"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="16dp"
+                android:textColor="@color/black"
+                android:textSize="28sp"
+                tools:text="Question text here" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="16dp"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btn_answer1"
+            style="@style/AnswerButton"
+            tools:text="Answer A" />
+
+        <Button
+            android:id="@+id/btn_answer2"
+            style="@style/AnswerButton"
+            tools:text="Answer B" />
+
+        <Button
+            android:id="@+id/btn_answer3"
+            style="@style/AnswerButton"
+            tools:text="Answer C" />
+
+        <Button
+            android:id="@+id/btn_answer4"
+            style="@style/AnswerButton"
+            tools:text="Answer D" />
+
+    </LinearLayout>
+
+</RelativeLayout>

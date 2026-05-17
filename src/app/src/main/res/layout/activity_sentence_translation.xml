@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDF8F1"
+    android:padding="16dp"
+    tools:context=".SentenceTranslationActivity">
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dịch câu này"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#3A5946" />
+
+    <TextView
+        android:id="@+id/tv_sentence_to_translate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv_title"
+        android:layout_marginTop="24dp"
+        android:text="This is my father."
+        android:textSize="20sp"
+        android:textColor="#3A5946" />
+
+    <com.google.android.flexbox.FlexboxLayout
+        android:id="@+id/flexbox_answer_area"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv_sentence_to_translate"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/answer_area_background"
+        android:minHeight="100dp"
+        app:flexWrap="wrap" />
+
+    <com.google.android.flexbox.FlexboxLayout
+        android:id="@+id/flexbox_word_bank"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/btn_check_answer"
+        android:layout_marginBottom="24dp"
+        app:alignContent="flex_start"
+        app:flexWrap="wrap"
+        app:justifyContent="center" />
+
+    <Button
+        android:id="@+id/btn_check_answer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:text="Kiểm tra" />
+
+</RelativeLayout>

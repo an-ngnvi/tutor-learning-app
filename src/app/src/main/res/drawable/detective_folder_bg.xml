@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Back page -->
+    <item android:top="10dp" android:left="5dp" android:right="5dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#D7CCC8" /> <!-- Light Brown -->
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+
+    <!-- Front Folder Cover -->
+    <item android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#8D6E63" /> <!-- Darker Brown -->
+            <corners 
+                android:topLeftRadius="8dp" 
+                android:topRightRadius="24dp"
+                android:bottomLeftRadius="8dp" 
+                android:bottomRightRadius="8dp" />
+            <padding android:left="16dp" android:top="16dp" android:right="16dp" android:bottom="16dp" />
+        </shape>
+    </item>
+    
+    <!-- "Top Secret" stamp effect could be an ImageView on top, but let's keep background simple -->
+</layer-list>

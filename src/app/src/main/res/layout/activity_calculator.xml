@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FDF8F1"
+    tools:context=".CalculatorActivity">
+
+    <!-- Display -->
+    <TextView
+        android:id="@+id/tv_result"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="end|bottom"
+        android:padding="32dp"
+        android:text="0"
+        android:textColor="#5D4037"
+        android:textSize="64sp" />
+
+    <!-- Buttons -->
+    <GridLayout
+        android:id="@+id/calculator_grid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="5">
+
+        <Button style="@style/CalculatorButton.Special" android:text="AC"/>
+        <Button style="@style/CalculatorButton.Special" android:text="+/-"/>
+        <Button style="@style/CalculatorButton.Special" android:text="%"/>
+        <Button style="@style/CalculatorButton.Operator" android:text="÷"/>
+
+        <Button style="@style/CalculatorButton.Number" android:text="7"/>
+        <Button style="@style/CalculatorButton.Number" android:text="8"/>
+        <Button style="@style/CalculatorButton.Number" android:text="9"/>
+        <Button style="@style/CalculatorButton.Operator" android:text="×"/>
+
+        <Button style="@style/CalculatorButton.Number" android:text="4"/>
+        <Button style="@style/CalculatorButton.Number" android:text="5"/>
+        <Button style="@style/CalculatorButton.Number" android:text="6"/>
+        <Button style="@style/CalculatorButton.Operator" android:text="-"/>
+
+        <Button style="@style/CalculatorButton.Number" android:text="1"/>
+        <Button style="@style/CalculatorButton.Number" android:text="2"/>
+        <Button style="@style/CalculatorButton.Number" android:text="3"/>
+        <Button style="@style/CalculatorButton.Operator" android:text="+"/>
+
+        <Button style="@style/CalculatorButton.Number" android:layout_columnSpan="2" android:layout_gravity="fill_horizontal" android:text="0"/>
+        <Button style="@style/CalculatorButton.Number" android:text="."/>
+        <Button style="@style/CalculatorButton.Operator" android:text="="/>
+
+    </GridLayout>
+
+</LinearLayout>

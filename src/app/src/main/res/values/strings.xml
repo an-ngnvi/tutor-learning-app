@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="box_count_format">%d hộp</string>
+</resources>
